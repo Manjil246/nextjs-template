@@ -1,0 +1,57 @@
+{
+  "name": "nextjs-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": {
+    "name": "Manjil Dhungana",
+    "email": "manjildhungana8@gmail.com"
+  },
+  "scripts": {
+    "dev": "next dev --turbo",
+    "build": "next build",
+    "start": "next start",
+    "preview": "next build && next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "ui": "bunx shadcn@latest",
+    "fmt:check": "prettier --check \"**/*.{ts,tsx,mdx,json}\" --cache",
+    "fmt": "prettier --write \"**/*.{ts,tsx,mdx,json}\" --cache --experimental-ternaries",
+    "clean": "rm -rf .next",
+    "cleani": "rm -rf .next && rm -rf node_modules && bun i"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lucide-react": "0.539.0",
+    "next": "^15.4.6",
+    "next-themes": "0.4.6",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "tailwind-merge": "^3.3.1",
+    "tailwindcss-animate": "^1.0.7"
+  },
+  "devDependencies": {
+    "@ianvs/prettier-plugin-sort-imports": "^4.6.2",
+    "@tailwindcss/postcss": "^4.1.12",
+    "@total-typescript/ts-reset": "^0.6.1",
+    "@types/eslint": "9.6.1",
+    "@types/node": "24.3.0",
+    "@types/react": "^19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "@typescript-eslint/eslint-plugin": "^8.39.1",
+    "@typescript-eslint/parser": "^8.39.1",
+    "autoprefixer": "^10.4.21",
+    "babel-plugin-react-compiler": "^19.0.0-beta-ebf51a3-20250411",
+    "eslint": "9.33.0",
+    "eslint-config-next": "15.4.6",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-react-compiler": "^19.0.0-beta-ebf51a3-20250411",
+    "eslint-plugin-tailwindcss": "^3.18.2",
+    "lint-staged": "^16.1.5",
+    "postcss": "8.5.6",
+    "prettier": "^3.6.2",
+    "prettier-plugin-tailwindcss": "^0.6.14",
+    "tailwindcss": "^3.4.17",
+    "typescript": "5.9.2"
+  }
+}
